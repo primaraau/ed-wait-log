@@ -1,7 +1,7 @@
 {
  "The Children's Hospital at Westmead": "2026-11-16T08:14:00+00:00",
  "Wyong Public Hospital": "2026-11-24T00:15:00+00:00",
- "Campbelltown Hospital": "2026-11-23T12:29:00+00:00",
+ "Campbelltown Hospital": "2026-11-30T10:10:00+00:00",
  "Nepean Hospital": "2026-11-09T04:11:00+00:00",
  "Prince of Wales Hospital": "2026-11-24T10:12:00+00:00",
  "Wagga Wagga Base Hospital": "2026-11-21T09:08:00+00:00",
@@ -27,5 +27,6 @@
  "_statewide": "2026-11-20T20:53:00+00:00",
  "Wollongong Hospital": "2026-11-24T10:12:00+00:00",
  "Bankstown Lidcombe Hospital": "2026-11-23T12:29:00+00:00",
- "Dubbo Base Hospital": "2026-11-25T03:44:00+00:00"
+ "Dubbo Base Hospital": "2026-11-25T03:44:00+00:00",
+ "Coffs Harbour Base Hospital": "2026-11-30T10:10:00+00:00"
 }
