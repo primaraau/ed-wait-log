@@ -1319,3 +1319,63 @@ polled_utc,hospital_id,hospital,lhd,facility_id,wait_count,source_updated_utc,be
 2026-12-11 20:08,209,Westmead Hospital,Western Sydney Local Health District,D224,19,2026-12-08T15:45:01,29,5,12,6,7,
 2026-12-11 20:08,213,Wollongong Hospital,Illawarra Shoalhaven Local Health District,P208,6,2026-12-08T15:45:01,39,5,12,6,7,
 2026-12-11 20:08,216,Wyong Public Hospital,Central Coast Local Health District,B206,11,2026-12-08T15:45:01,25,10,12,6,7,
+2026-12-12 10:30,2,Armidale Rural Referral Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,3,Auburn Hospital & Community Health Services,Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,7,Bankstown Lidcombe Hospital,South Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,12,Bathurst Base Hospital,Western NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,16,Belmont Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,19,Blacktown Hospital,Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,22,Blue Mountains District ANZAC Memorial Hospital,Nepean Blue Mountains Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,28,Bowral Hospital,South Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,32,Broken Hill Base Hospital,Far West Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,224,Calvary Mater Newcastle,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,39,Campbelltown Hospital,South Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,41,Canterbury Hospital,Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,44,Cessnock District Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,46,Coffs Harbour Base Hospital,Mid North Coast Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,49,Concord Repatriation General Hospital,Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,67,Dubbo Base Hospital,Western NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,71,Fairfield Hospital,South Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,79,Gosford Hospital,Central Coast Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,80,Goulburn Base Hospital,Southern NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,81,Grafton Base Hospital,Northern NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,84,Griffith Base Hospital,Murrumbidgee Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,88,Gunnedah District Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,95,Hornsby Ku-ring-gai Hospital,Northern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,96,Inverell District Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,100,John Hunter Hospital (including Royal Newcastle Centre and John Hunter Children's Hospital),Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,102,Kempsey District Hospital,Mid North Coast Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,109,Lismore Base Hospital,Northern NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,110,Lithgow Integrated Health Service,Nepean Blue Mountains Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,111,Liverpool Hospital,South Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,123,Manning Rural Referral Hospital (Taree),Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,127,Milton Ulladulla Hospital,Illawarra Shoalhaven Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,130,Moree District Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,132,Mount Druitt Hospital,Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,136,Murwillumbah District Hospital,Northern NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,137,Muswellbrook Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,138,Narrabri District Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,142,Nepean Hospital,Nepean Blue Mountains Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,328,Northern Beaches Hospital,Northern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,147,Orange Health Service,Western NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,152,Port Macquarie Base Hospital,Mid North Coast Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,155,Prince of Wales Hospital,South Eastern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,161,Royal North Shore Hospital,Northern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,162,Royal Prince Alfred Hospital,Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,165,Ryde Hospital,Northern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,168,Shellharbour Hospital,Illawarra Shoalhaven Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,169,Shoalhaven Hospital,Illawarra Shoalhaven Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,170,Singleton District Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,172,St George Hospital,South Eastern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,175,St Vincent's Hospital,St Vincent's Health Network,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,176,Sutherland Hospital & Community Health Service,South Eastern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,177,Sydney Children's Hospital,Sydney Children's Hospitals Specialty Network,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,178,Sydney Hospital & Sydney Eye Hospital,South Eastern Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,179,Tamworth Rural Referral Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,181,The Children's Hospital at Westmead,Sydney Children's Hospitals Specialty Network,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,120,The New Maitland Hospital,Hunter New England Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,183,Tweed Valley Hospital,Northern NSW Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,198,Wagga Wagga Base Hospital,Murrumbidgee Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,209,Westmead Hospital,Western Sydney Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,213,Wollongong Hospital,Illawarra Shoalhaven Local Health District,,,,,,,,,HTTP Error 403: Forbidden
+2026-12-12 10:30,216,Wyong Public Hospital,Central Coast Local Health District,,,,,,,,,HTTP Error 403: Forbidden
